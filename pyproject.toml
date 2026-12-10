@@ -7,7 +7,7 @@ name = "isac-ofdm-sensing"
 version = "0.1.0"
 description = "OFDM-based integrated sensing and communication (ISAC) range-Doppler toolkit"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = {text = "MIT"}
 authors = [{name = "Sunny Arelli"}]
 keywords = ["6G", "3GPP", "Release 20", "wireless", "5G-Advanced"]
